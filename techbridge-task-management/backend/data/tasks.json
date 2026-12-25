@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "day": 1,
+    "title": "Build the TechBridge Homepage",
+    "description": "Responsive landing page with dark bento UI, header navigation, and program highlights.",
+    "status": "Completed",
+    "deliverables": [
+      "Semantic HTML5 homepage",
+      "Shared styles.css design tokens",
+      "GitHub Pages deployment"
+    ],
+    "tip": "Verify mobile menu toggle and primary CTA links."
+  },
+  {
+    "id": 2,
+    "day": 4,
+    "title": "Build the TechBridge Programs Experience",
+    "description": "Dedicated programs overview presenting Data Analytics and Web Development tracks.",
+    "status": "Completed",
+    "deliverables": [
+      "programs.html track breakdown",
+      "Consistent header/footer links",
+      "Mobile-friendly cards"
+    ],
+    "tip": "Confirm anchor links from index.html land cleanly."
+  },
+  {
+    "id": 3,
+    "day": 8,
+    "title": "Build the Internship Tasks Experience",
+    "description": "Static roadmap timeline outlining all 8 milestones and difficulty scaling.",
+    "status": "Completed",
+    "deliverables": [
+      "tasks.html timeline layout",
+      "Progression strip",
+      "Responsive spacing"
+    ],
+    "tip": "Check contrast on day pills and status badges."
+  },
+  {
+    "id": 4,
+    "day": 11,
+    "title": "Build an Interactive Internship Roadmap",
+    "description": "Vanilla JS two-track switcher for Data Analytics and Web Development without reloads.",
+    "status": "Completed",
+    "deliverables": [
+      "tasks.js track datasets",
+      "Active track indicator",
+      "Zero-refresh switching"
+    ],
+    "tip": "Confirm both tracks render all 8 items in order."
+  },
+  {
+    "id": 5,
+    "day": 15,
+    "title": "Build the TechBridge Challenge Hub",
+    "description": "Filterable challenge catalog with track/difficulty controls and detail modal.",
+    "status": "Completed",
+    "deliverables": [
+      "challenges.html & challenges.js",
+      "Combined filters + reset",
+      "Accessible detail modal"
+    ],
+    "tip": "Test Escape key and focus return on modal close."
+  },
+  {
+    "id": 6,
+    "day": 19,
+    "title": "Build the TechBridge Intern Dashboard",
+    "description": "Interactive intern workspace with live progress bar, filters, task modal, and tech explorer.",
+    "status": "Completed",
+    "deliverables": [
+      "dashboard.html & dashboard.js",
+      "Live progress bar and status filters",
+      "Technology Explorer"
+    ],
+    "tip": "Toggle task statuses and confirm ratio + bar update together."
+  },
+  {
+    "id": 7,
+    "day": 22,
+    "title": "Build a TechBridge Task Management API",
+    "description": "Node.js + Express REST API connected to the Intern Dashboard with persistent JSON storage.",
+    "status": "In Progress",
+    "deliverables": [
+      "Express GET/PUT endpoints (/api/tasks)",
+      "Persistent data/tasks.json storage",
+      "Dashboard connected via fetch()"
+    ],
+    "tip": "Toggle a task status and reload to verify JSON persistence."
+  },
+  {
+    "id": 8,
+    "day": 26,
+    "title": "Build the Complete TechBridge Internship Platform",
+    "description": "Final integration, QA pass, navigation polish, and production release.",
+    "status": "Not Started",
+    "deliverables": [
+      "Cross-page UX audit",
+      "Clean repository state",
+      "Final submission pack"
+    ],
+    "tip": "Run a fresh incognito check across mobile and desktop."
+  }
+]

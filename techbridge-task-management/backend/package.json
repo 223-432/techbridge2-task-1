@@ -1,0 +1,19 @@
+{
+  "name": "techbridge-task-management-api",
+  "version": "1.0.0",
+  "description": "TechBridge Task 7 REST API — Node.js + Express backend with JSON persistence for the Intern Dashboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "techbridge",
+    "express",
+    "rest-api",
+    "task-management"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

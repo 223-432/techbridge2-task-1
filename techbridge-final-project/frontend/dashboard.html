@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101311">
+  <title>Dashboard | TechBridge Services</title>
+  <link rel="icon" type="image/png" href="../../images/logo.png">
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="scripts/api.js" defer></script>
+  <script src="scripts/dashboard.js" defer></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html"><img src="../../images/logo.png" alt=""><span>TechBridge <small>Services</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="dashboard.html">Dashboard</a><a href="challenges.html">Challenges</a><a href="index.html#about">About / Programs</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle light and dark theme">☼</button>
+  </header>
+  <main class="wrap page-main">
+    <section class="page-intro"><div><p class="eyebrow"><span class="live-dot"></span> INTERN WORKSPACE</p><h1>Your progress, at a glance.</h1><p>Stay focused on the next step. You’re building momentum, Eze.</p></div><div class="connection-pill" id="backend-status" role="status"><span class="connection-dot"></span><span>Backend Status: Connecting</span></div></section>
+    <section class="dashboard-overview">
+      <article class="profile-card bento-card"><div class="avatar">E</div><div><p class="eyebrow">YOUR PROFILE</p><h2>Eze</h2><p>Web Development Track</p></div><span class="track-chip">WEB DEV</span></article>
+      <article class="progress-card bento-card"><div class="progress-top"><div><p class="eyebrow">OVERALL PROGRESS</p><strong id="progress-value">—%</strong></div><span id="progress-label">Loading progress</span></div><div class="progress-track" role="progressbar" aria-label="Task completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-bar"></span></div><div class="progress-caption"><span id="completed-caption">0 completed</span><span id="remaining-caption">0 remaining</span></div></article>
+    </section>
+    <section class="stats-grid" aria-label="Task summary">
+      <article class="stat-card bento-card"><span class="stat-symbol">▦</span><p>Total tasks</p><strong id="total-count">—</strong><small>Across your roadmap</small></article>
+      <article class="stat-card bento-card"><span class="stat-symbol">✓</span><p>Completed</p><strong id="completed-count">—</strong><small>Milestones achieved</small></article>
+      <article class="stat-card bento-card"><span class="stat-symbol">◷</span><p>Remaining</p><strong id="remaining-count">—</strong><small>Ready when you are</small></article>
+    </section>
+    <section class="task-section">
+      <div class="section-heading"><div><p class="eyebrow">YOUR ROADMAP</p><h2>Internship tasks <span class="count-badge" id="task-count"></span></h2></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="task-search" type="search" placeholder="Search tasks..." aria-label="Search tasks"></label></div>
+      <div id="task-list" class="task-list" aria-live="polite"><div class="loading-state"><span class="spinner"></span>Loading tasks...</div></div>
+    </section>
+  </main>
+  <div class="modal-backdrop" id="task-modal" hidden><section class="dialog bento-card" role="dialog" aria-modal="true" aria-labelledby="task-modal-title"><button class="modal-close" type="button" aria-label="Close dialog">×</button><p class="eyebrow" id="task-modal-meta">TASK DETAILS</p><h2 id="task-modal-title"></h2><p id="task-modal-description"></p><p id="task-modal-error" class="inline-error" role="alert" hidden></p><div id="task-modal-deliverables" class="detail-list"></div><div id="task-modal-tip" class="tip-box"></div></section></div>
+  <footer class="wrap site-footer"><span>© 2026 TechBridge Services</span><a href="challenges.html">Explore challenges ↗</a></footer>
+</body>
+</html>

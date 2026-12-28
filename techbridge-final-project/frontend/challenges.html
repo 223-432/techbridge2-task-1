@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101311">
+  <title>Challenges | TechBridge Services</title>
+  <link rel="icon" type="image/png" href="../../images/logo.png">
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="scripts/api.js" defer></script>
+  <script src="scripts/challenges.js" defer></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html"><img src="../../images/logo.png" alt=""><span>TechBridge <small>Services</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a class="active" href="challenges.html">Challenges</a><a href="index.html#about">About / Programs</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle light and dark theme">☼</button>
+  </header>
+  <main class="wrap page-main">
+    <section class="challenge-hero bento-card"><div><p class="eyebrow"><span class="live-dot"></span> THE CHALLENGE HUB</p><h1>Learn by making<br><span>something real.</span></h1><p>Choose a brief, stretch your skills, and build something you’re proud to share.</p></div><div class="challenge-decoration" aria-hidden="true"><span>✳</span><small>YOUR NEXT<br>BIG IDEA</small></div></section>
+    <section class="task-section challenge-section">
+      <div class="section-heading"><div><p class="eyebrow">PICK YOUR NEXT PROJECT</p><h2>Challenges <span class="count-badge" id="challenge-count"></span></h2></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="challenge-search" type="search" placeholder="Search challenges..." aria-label="Search challenges"></label></div>
+      <div class="filter-row"><label>Track<select id="track-filter"><option value="All">All tracks</option><option value="Data Analytics">Data Analytics</option><option value="Web Development">Web Development</option></select></label><label>Difficulty<select id="difficulty-filter"><option value="All">All levels</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label></div>
+      <div id="challenge-list" class="challenge-grid" aria-live="polite"><div class="loading-state"><span class="spinner"></span>Loading challenges...</div></div>
+    </section>
+  </main>
+  <div class="modal-backdrop" id="challenge-modal" hidden><section class="dialog bento-card" role="dialog" aria-modal="true" aria-labelledby="challenge-modal-title"><button class="modal-close" type="button" aria-label="Close dialog">×</button><p class="eyebrow" id="challenge-modal-meta">CHALLENGE BRIEF</p><h2 id="challenge-modal-title"></h2><p id="challenge-modal-description"></p><p id="challenge-modal-error" class="inline-error" role="alert" hidden></p><div class="detail-block"><h3>Objective</h3><p id="challenge-modal-objective"></p></div><div class="detail-block"><h3>Expected outcome</h3><p id="challenge-modal-outcome"></p></div><div class="detail-block"><h3>Deliverable</h3><p id="challenge-modal-deliverable"></p></div><div class="modal-tags" id="challenge-modal-tags"></div></section></div>
+  <footer class="wrap site-footer"><span>© 2026 TechBridge Services</span><a href="dashboard.html">Back to your dashboard ↗</a></footer>
+</body>
+</html>

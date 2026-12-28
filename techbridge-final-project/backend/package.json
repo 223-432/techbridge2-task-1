@@ -1,0 +1,20 @@
+{
+  "name": "techbridge-intern-management-platform-api",
+  "version": "1.0.0",
+  "description": "TechBridge Task 8 Final Project — Express REST API powering the Intern Management Platform (Tasks & Challenges).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "techbridge",
+    "express",
+    "rest-api",
+    "internship",
+    "final-project"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
